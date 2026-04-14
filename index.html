@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profissão Programador</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #0f172a;
+      color: #e2e8f0;
+    }
+
+    header {
+      background: #020617;
+      padding: 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0;
+      color: #38bdf8;
+    }
+
+    nav {
+      background: #020617;
+      padding: 10px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+    }
+
+    nav a {
+      color: #e2e8f0;
+      text-decoration: none;
+      font-weight: bold;
+      padding: 8px 12px;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+
+    nav a:hover {
+      background: #38bdf8;
+      color: #020617;
+    }
+
+    section {
+      display: none;
+      padding: 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    section.active {
+      display: block;
+    }
+
+    h2 {
+      color: #38bdf8;
+    }
+
+    .card {
+      background: #020617;
+      padding: 20px;
+      margin-top: 20px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.5);
+    }
+
+    footer {
+      background: #020617;
+      text-align: center;
+      padding: 20px;
+      margin-top: 30px;
+      font-size: 14px;
+    }
+
+    @media (max-width: 600px) {
+      header h1 { font-size: 20px; }
+      section { padding: 15px; }
+      .card { padding: 15px; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Profissão Programador</h1>
+  <p>Guia completo sobre a carreira mais importante da era digital</p>
+</header>
+
+<nav>
+  <a onclick="mostrar('o-que-e')">O que é</a>
+  <a onclick="mostrar('importancia')">Importância</a>
+  <a onclick="mostrar('areas')">Áreas</a>
+  <a onclick="mostrar('estudos')">Estudos</a>
+  <a onclick="mostrar('futuro')">Futuro</a>
+  <a onclick="mostrar('curiosidades')">Curiosidades</a>
+</nav>
+
+<section id="o-que-e" class="active">
+  <h2>O que é a profissão de programador?</h2>
+  <div class="card">
+    <p>O programador é o profissional responsável por desenvolver soluções tecnológicas por meio da escrita de código. Ele transforma ideias em sistemas reais, criando desde simples páginas web até sistemas complexos utilizados por grandes empresas.</p>
+
+    <h3>Funções principais</h3>
+    <ul>
+      <li>Desenvolver softwares, aplicativos e sistemas</li>
+      <li>Escrever e testar códigos</li>
+      <li>Corrigir erros (debugging)</li>
+      <li>Manter e atualizar sistemas</li>
+      <li>Trabalhar em equipe com designers e analistas</li>
+    </ul>
+
+    <h3>Tipos de programadores</h3>
+    <ul>
+      <li>Front-end (interface visual)</li>
+      <li>Back-end (lógica e servidores)</li>
+      <li>Full-stack (ambos)</li>
+      <li>Mobile (apps)</li>
+      <li>Game developer</li>
+    </ul>
+  </div>
+</section>
+
+<section id="importancia">
+  <h2>Importância na sociedade</h2>
+  <div class="card">
+    <p>A programação é a base do mundo digital. Praticamente tudo hoje depende de sistemas criados por programadores.</p>
+
+    <h3>Onde a programação está presente</h3>
+    <ul>
+      <li>Redes sociais e comunicação</li>
+      <li>Bancos e finanças digitais</li>
+      <li>Educação online</li>
+      <li>Hospitais e sistemas médicos</li>
+      <li>Transporte e aplicativos</li>
+    </ul>
+
+    <h3>Impactos</h3>
+    <ul>
+      <li>Automação de tarefas repetitivas</li>
+      <li>Aumento da produtividade</li>
+      <li>Facilidade de acesso à informação</li>
+      <li>Inovação tecnológica constante</li>
+    </ul>
+  </div>
+</section>
+
+<section id="areas">
+  <h2>Áreas de atuação</h2>
+  <div class="card">
+    <h3>Desenvolvimento Web</h3>
+    <p>Criação de sites, sistemas e plataformas online.</p>
+
+    <h3>Desenvolvimento Mobile</h3>
+    <p>Aplicativos para Android e iOS.</p>
+
+    <h3>Desenvolvimento de Jogos</h3>
+    <p>Criação de jogos digitais para diversas plataformas.</p>
+
+    <h3>Inteligência Artificial</h3>
+    <p>Criação de sistemas inteligentes e aprendizado de máquina.</p>
+
+    <h3>Segurança da Informação</h3>
+    <p>Proteção de dados e sistemas contra ataques.</p>
+
+    <h3>Ciência de Dados</h3>
+    <p>Análise de grandes volumes de dados para gerar insights.</p>
+
+    <h3>DevOps</h3>
+    <p>Integração entre desenvolvimento e infraestrutura.</p>
+  </div>
+</section>
+
+<section id="estudos">
+  <h2>Base de estudos</h2>
+  <div class="card">
+    <h3>Lógica de Programação</h3>
+    <p>Fundamental para resolver problemas de forma estruturada.</p>
+
+    <h3>Algoritmos</h3>
+    <p>Sequências lógicas de passos para resolver problemas.</p>
+
+    <h3>Linguagens de Programação</h3>
+    <ul>
+      <li>JavaScript (web)</li>
+      <li>Python (dados e IA)</li>
+      <li>Java (empresas e apps)</li>
+      <li>C# (jogos e sistemas)</li>
+    </ul>
+
+    <h3>Banco de Dados</h3>
+    <p>SQL e NoSQL para armazenamento de dados.</p>
+
+    <h3>Controle de Versão</h3>
+    <p>Uso do Git e GitHub para gerenciar código.</p>
+
+    <h3>Soft Skills</h3>
+    <ul>
+      <li>Trabalho em equipe</li>
+      <li>Comunicação</li>
+      <li>Resolução de problemas</li>
+    </ul>
+
+    <h3>Inglês</h3>
+    <p>Essencial para estudar e trabalhar na área.</p>
+  </div>
+</section>
+
+<section id="futuro">
+  <h2>Impacto no futuro</h2>
+  <div class="card">
+    <p>A profissão de programador continuará crescendo e se tornando ainda mais essencial.</p>
+
+    <h3>Tendências tecnológicas</h3>
+    <ul>
+      <li>Inteligência Artificial avançada</li>
+      <li>Automação total de processos</li>
+      <li>Internet das Coisas (IoT)</li>
+      <li>Realidade Virtual e Aumentada</li>
+      <li>Computação em Nuvem</li>
+    </ul>
+
+    <h3>Mercado de trabalho</h3>
+    <ul>
+      <li>Alta demanda global</li>
+      <li>Possibilidade de trabalho remoto</li>
+      <li>Salários elevados</li>
+      <li>Oportunidades internacionais</li>
+    </ul>
+
+    <h3>Conclusão</h3>
+    <p>O programador não apenas acompanha o futuro — ele constrói o futuro. É uma carreira com grande impacto social, econômico e tecnológico.</p>
+  </div>
+</section>
+
+<section id="curiosidades">
+  <h2>Curiosidades sobre Programação</h2>
+  <div class="card">
+    <h3>Origem da Programação</h3>
+    <p>A primeira programadora da história foi Ada Lovelace, no século XIX, ao trabalhar com a Máquina Analítica.</p>
+
+    <h3>Primeiro Bug da História</h3>
+    <p>O termo "bug" surgiu quando um inseto real foi encontrado dentro de um computador em 1947, causando erro no sistema.</p>
+
+    <h3>Bilhões de Linhas de Código</h3>
+    <p>Grandes sistemas como redes sociais possuem bilhões de linhas de código mantidas por milhares de programadores.</p>
+
+    <h3>Programadores no Mundo Todo</h3>
+    <p>A programação é uma das poucas profissões que permite trabalhar de qualquer lugar do mundo, apenas com um computador e internet.</p>
+
+    <h3>Erros são Normais</h3>
+    <p>Programadores passam grande parte do tempo corrigindo erros. Errar faz parte do aprendizado e do desenvolvimento.</p>
+
+    <h3>Salários Altos</h3>
+    <p>Devido à alta demanda, programadores estão entre os profissionais mais bem pagos em diversas áreas.</p>
+
+    <h3>Aprendizado Contínuo</h3>
+    <p>A tecnologia muda rapidamente, então programadores precisam estudar constantemente para se manter atualizados.</p>
+
+    <h3>Jogos e Apps Famosos</h3>
+    <p>Aplicativos e jogos que usamos diariamente foram criados por equipes de programadores ao redor do mundo.</p>
+  </div>
+</section>
+
+<footer>
+  <p>Trabalho escolar - Profissão Programador | Completo</p>
+</footer>
+
+<script>
+  function mostrar(id) {
+    const secoes = document.querySelectorAll('section');
+    secoes.forEach(sec => sec.classList.remove('active'));
+    document.getElementById(id).classList.add('active');
+  }
+</script>
+
+</body>
+</html>
